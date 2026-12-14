@@ -64,6 +64,11 @@
 <table>
 <tr>
   <td>📝</td>
+  <td><a href='https://yecheng.qzz.io/posts.html#post-dd85d890-0dfb-4140-9d02-ec35bee256b9'>【FREE!!!】Discora</a></td>
+  <td><code>📅 Mon, 14 Dec 2026</code></td>
+</tr>
+<tr>
+  <td>📝</td>
   <td><a href='https://yecheng.qzz.io/posts.html#post-cd6f624f-4051-401c-b124-974aca52199c'>## Wish You a Merry Christmas in 2026!</a></td>
   <td><code>📅 Thu, 03 Dec 2026</code></td>
 </tr>
@@ -79,7 +84,7 @@
 </tr>
 </table>
 
-<p align='right'><sup><i>Last updated: 2026-12-14 02:31 UTC</i></sup></p>
+<p align='right'><sup><i>Last updated: 2026-12-14 07:36 UTC</i></sup></p>
 <!-- BLOG-POSTS:END -->
 
 ---
