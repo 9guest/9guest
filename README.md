@@ -42,13 +42,18 @@
 <table>
 <tr>
   <td>🚀</td>
-  <td><a href='https://yecheng.qzz.io/project-detail.html?id=mirrorand'><b>MirrorAnd</b></a><br><sub>A modern, ultra-low latency Android screen mirroring & management GUI for Windows powered by Scrcpy.</sub></td>
-  <td><code>📅 Sat, 29 Aug 2026</code></td>
+  <td><a href='https://yecheng.qzz.io/project-detail.html?id=discora'><b>Discora</b></a><br><sub>A lightweight, self-hosted local Discord music bot & desktop audio manager for Windows.</sub></td>
+  <td><code>📅 Wed, 02 Dec 2026</code></td>
 </tr>
 <tr>
   <td>🚀</td>
   <td><a href='https://yecheng.qzz.io/project-detail.html?id=gitlab-pipeliner'><b>GitLab Pipeliner</b></a><br><sub>A lightweight, real-time GitLab CI/CD desktop monitor, job log viewer, and pipeline runner for Windows.</sub></td>
   <td><code>📅 Fri, 13 Nov 2026</code></td>
+</tr>
+<tr>
+  <td>🚀</td>
+  <td><a href='https://yecheng.qzz.io/project-detail.html?id=mirrorand'><b>MirrorAnd</b></a><br><sub>A modern, ultra-low latency Android screen mirroring & management GUI for Windows powered by Scrcpy.</sub></td>
+  <td><code>📅 Sat, 29 Aug 2026</code></td>
 </tr>
 </table>
 <!-- PROJECTS:END -->
@@ -57,6 +62,11 @@
 ## Latest Updates & Blog Posts
 
 <table>
+<tr>
+  <td>📝</td>
+  <td><a href='https://yecheng.qzz.io/posts.html#post-cd6f624f-4051-401c-b124-974aca52199c'>## Wish You a Merry Christmas in 2026!</a></td>
+  <td><code>📅 Thu, 03 Dec 2026</code></td>
+</tr>
 <tr>
   <td>📝</td>
   <td><a href='https://yecheng.qzz.io/posts.html#post-7ebbd4ce-5545-42eb-b791-4a72dfc309f8'>GitLab Pipeliner</a></td>
@@ -69,7 +79,7 @@
 </tr>
 </table>
 
-<p align='right'><sup><i>Last updated: 2026-12-14 01:53 UTC</i></sup></p>
+<p align='right'><sup><i>Last updated: 2026-12-14 02:31 UTC</i></sup></p>
 <!-- BLOG-POSTS:END -->
 
 ---
