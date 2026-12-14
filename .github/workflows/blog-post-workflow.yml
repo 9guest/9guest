@@ -10,10 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v6
 
     - name: Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v6
       with:
         python-version: '3.10'
 
@@ -97,7 +97,7 @@ jobs:
             content = f.read()
 
         # 1. Update Projects section
-        proj_md = build_projects_section("https://yecheng.qzz.io/projects-feed.xml")
+        proj_md = build_projects_section("https://iidwrhnqpcwpmekvlyaf.supabase.co/functions/v1/rss?type=projects")
         if proj_md:
             p_start = "<!-- PROJECTS:START -->"
             p_end = "<!-- PROJECTS:END -->"
@@ -110,7 +110,7 @@ jobs:
                 print("PROJECTS markers not found in README.md")
 
         # 2. Update Blog Posts section
-        posts_md = build_posts_section("https://yecheng.qzz.io/feed.xml")
+        posts_md = build_posts_section("https://iidwrhnqpcwpmekvlyaf.supabase.co/functions/v1/rss?type=posts")
         if posts_md:
             b_start = "<!-- BLOG-POSTS:START -->"
             b_end = "<!-- BLOG-POSTS:END -->"
