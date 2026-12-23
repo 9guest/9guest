@@ -42,6 +42,11 @@
 <table>
 <tr>
   <td>🚀</td>
+  <td><a href='https://yecheng.qzz.io/project-detail.html?id=clipbat'><b>Clipbat</b></a></td>
+  <td><code>📅 Wed, 23 Dec 2026</code></td>
+</tr>
+<tr>
+  <td>🚀</td>
   <td><a href='https://yecheng.qzz.io/project-detail.html?id=discora'><b>Discora</b></a><br><sub>A lightweight, self-hosted local Discord music bot & desktop audio manager for Windows.</sub></td>
   <td><code>📅 Wed, 02 Dec 2026</code></td>
 </tr>
@@ -89,7 +94,7 @@
 </tr>
 </table>
 
-<p align='right'><sup><i>Last updated: 2026-12-22 22:53 UTC</i></sup></p>
+<p align='right'><sup><i>Last updated: 2026-12-23 05:41 UTC</i></sup></p>
 <!-- BLOG-POSTS:END -->
 
 ---
