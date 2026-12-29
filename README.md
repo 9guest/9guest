@@ -42,7 +42,7 @@
 <table>
 <tr>
   <td>🚀</td>
-  <td><a href='https://yecheng.qzz.io/project-detail.html?id=clipbat'><b>Clipbat</b></a></td>
+  <td><a href='https://yecheng.qzz.io/project-detail.html?id=clipbat'><b>ClipBat</b></a><br><sub>All-in-one local Windows Clipboard Manager, Auto-Detect Media Downloader, Desktop Mascot, and Offline Moonshine Voice Typing suite.</sub></td>
   <td><code>📅 Wed, 23 Dec 2026</code></td>
 </tr>
 <tr>
@@ -94,7 +94,7 @@
 </tr>
 </table>
 
-<p align='right'><sup><i>Last updated: 2026-12-29 01:41 UTC</i></sup></p>
+<p align='right'><sup><i>Last updated: 2026-12-29 14:50 UTC</i></sup></p>
 <!-- BLOG-POSTS:END -->
 
 ---
